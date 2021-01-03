@@ -12,4 +12,4 @@ Where `...` indicates 0 or more additional variables. Variables passed to this c
 __Basic usage:__  
 `print(...);`  
 `println(...);`  
-Where `...` indicates 1 or more strings, or variables. You may also specify raw data.  
+Where `...` indicates 1 or more strings or variables. You may also specify raw data.  
