@@ -10,7 +10,12 @@ Building from source can be tricky if your environment isn't set up correctly. I
 
 ## Master branch
 
-Going forward, the master branch will contain code that is guaranteed to compile on Linux without error. As of writing (14 Sep 2021), master has yet to see any current changes to the dev branch because those changes have not yet been thoroughly tested. CMakeLists.txt has been configured such that given the specification to build for release, it will use `-Wall` and `-Werr`. If your code does **NOT compile without error using** `cmake --DCMAKE_BUILD_TYPE=Release ..`, it will not be considered for a pull request into the master branch.
+Going forward, the master branch will contain code that is guaranteed to compile on Linux without error. As of writing (14 Sep 2021), master has yet to see any current changes to the dev branch because those changes have not yet been thoroughly tested. CMakeLists.txt has been configured such that given the specification to build for release, it will use `-Wall` and `-Werr`. If your code does **NOT compile without error using**
+```
+cmake --DCMAKE_BUILD_TYPE=Release ..
+make
+```
+it will not be considered for a pull request into the master branch.
 
 ## Dev branch
 
