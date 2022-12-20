@@ -19,8 +19,12 @@ or, if you prefer to use SSH
 `git clone git@github.com:Asterisk007/prse.git`  
 
 2. Build the source code  
-`cd prse/src`  
-`make`  
+```
+cd prse/src
+mkdir build && cd build
+cmake --DCMAKE_BUILD_TYPE=Release ..
+make
+```
 
 3. Test that your build is functional  
 `./prsec --version`  
