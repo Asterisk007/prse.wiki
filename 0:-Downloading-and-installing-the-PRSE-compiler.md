@@ -1,5 +1,5 @@
 0. Ensure you have the prerequisites taken care of:  
-! This program was designed to run on Linux-based operating systems. I cannot guarantee compatibility with any other OS at the current moment. !
+**This program was designed to run on Linux-based operating systems. I cannot guarantee compatibility with any other OS at the current moment.**
 * Intermediate knowledge of Linux terminal commands, and using Linux systems. You'll need to at least know:
   - How to download source files and compile them
   - How to obtain and install the programs necessary to compile said source files
@@ -33,4 +33,4 @@ Documentation available online at https://asterisk007.gitlab.io/prse/docs/
 
 4. Install the compiler  
 `make install`  
-! You may need to run `make install` as super user !
+**You may need to run `make install` as super user**
