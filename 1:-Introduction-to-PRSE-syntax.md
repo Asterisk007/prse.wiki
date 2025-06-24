@@ -20,3 +20,26 @@ let a: int = 20;
 Note that PRSE uses Resource Acquisition Is Initialization (RAII) principles for variable declaration. If you need to create a variable for later use, you still need to assign it some non-null value.
 
 ## Functions
+
+Syntax:
+```
+function Name (param_1: type): return_type {
+    // Function body
+}
+```
+
+`param_1` can be any primitive type. You may define as many parameters as you need in the function, or you can omit parameters altogether. A function's return type can be any primitive type. You may alternatively use the keyword func in place of function.
+
+Each parameter defined in a function must have a type attached to it. For instance:
+```
+function foo (bar: int, baz: double): string {
+    // ...
+}
+```
+is valid syntax, whereas:
+```
+function bit (bark, batch): string {
+    // ...
+}
+```
+is **not** valid syntax.
