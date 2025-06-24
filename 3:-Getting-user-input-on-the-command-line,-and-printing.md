@@ -1,15 +1,35 @@
-To gather user input in your program, and subsequently print something out (also called I/O), you will need the following things in your program:  
-* A `use "io"` statement somewhere at the top
-* A `get_input()` call in a function
-* A `print()` or `println()` call in a function
+Terminal I/O in PRSE uses the following syntax:
+```
+use "io"
 
-## `get_input()`
-__Basic usage:__  
-`get_input(variable, ...);`  
-Where `...` indicates 0 or more additional variables. Variables passed to this call may be of any primitive type.  
+func main() {
+    print("Enter a number? ");
+    let a_number: int = 0;
+    get_input(a_number);
+    println("That's " + a_number$string);
+}
+```
 
-## `print()` and `println()`
-__Basic usage:__  
-`print(...);`  
-`println(...);`  
-Where `...` indicates 1 or more strings or variables. You may also specify raw data.  
+## Terminal input
+<table>
+<tr>
+    <th>Function</th>
+    <td><code>get_input()</code></td>
+</tr>
+<tr>
+    <th>Usage</th>
+    <td><code>get_input(variable, ...);</code>, Where <code>...</code> indicates 0 or more additional variables. Variables passed to this call may be of any primitive type.</td>
+</tr>
+</table>
+
+## Terminal output
+<table>
+<tr>
+    <th>Function</th>
+    <td><code>print()</code><code>println()</code></td>
+</tr>
+<tr>
+    <th>Usage</th>
+    <td><code>print(...);</code>, <code>println(...);</code>, Where <code>...</code> indicates 1 or more strings or variables. You may also specify raw data.</td>
+</tr>
+</table>
