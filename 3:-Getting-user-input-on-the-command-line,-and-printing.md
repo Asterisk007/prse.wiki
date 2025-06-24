@@ -26,7 +26,7 @@ func main() {
 <table>
 <tr>
     <th>Function</th>
-    <td><code>print()</code><code>println()</code></td>
+    <td><code>print();</code><code>println();</code></td>
 </tr>
 <tr>
     <th>Usage</th>
